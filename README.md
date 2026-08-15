@@ -55,7 +55,7 @@ Still early in the journey, but consistently building and improving....
 
 - Become a strong software engineer with solid fundamentals
 - Build projects that solve real problems
-- Contribute to open source someday
+- Contribute to open source projects
 - Create products instead of just tutorial clones
 
 ---
