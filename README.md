@@ -34,6 +34,7 @@ Still early in the journey, but consistently building and improving....
 - Tailwind CSS
 - FastAPI(MySQL db)
 - Docker
+- Blockchain/Ethereum
   
 
 ### Currently Learning
