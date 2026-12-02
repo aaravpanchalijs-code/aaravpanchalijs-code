@@ -28,25 +28,24 @@ me = {
     "education": "Mechanical Engineering @ IIT Jodhpur",
     "interests": [
         "Backend Engineering",
-        "Distributed Systems",
-        "Networking",
+        "System Design",
+        "Computer Networking",
+        "Blockchain Technologies",
         "Cybersecurity",
-        "AI Infrastructure",
     ],
     "languages": ["C", "C++", "Go", "Python", "JavaScript"],
     "currently_exploring": [
-        "Systems Programming",
-        "Network Infrastructure",
-        "Distributed Computing",
+        "Networking with AI Infrastructure",
+        "Ethereum and Blockchain",
+        "CyberSecurity",
     ],
-    "philosophy": "Understand how things work. Then build them.",
 }
 ```
 
 ## 🌱 How I got here
 
-- **2025** — Started exploring software development alongside Mechanical Engineering.
-- **2025–26** — Built backend applications, explored networking and contributed to development projects.
+- **2025** — Started exploring software development while being a mentee in colleges club projects.
+- **Early 2026** — Built backend applications, explored computer networking and contributed to development projects.
 - **2026** — Started working on systems-oriented projects involving Go, cybersecurity and infrastructure.
 
 ## 💼 Experience & Collaboration
