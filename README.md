@@ -53,7 +53,7 @@ me = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/devlup-labs/Ghostwire">Ghostwire-SoC'26</a></h3>
+      <h3>🛡️ <a href="https://github.com/aaravpanchalijs-code/Ghostwire-SoC-26">Ghostwire-SoC'26</a></h3>
       <sub><b>Zero Trust Networking (ZTNA) · Go</b></sub>
       <p>A self-hosted Zero Trust remote-access platform implemented on top of WireGuard protocol and focused peer-to-peer connectivity.</p>
       <p><code>Go</code> <code>WireGuard</code> <code>STUN</code> <code>Networking</code></p>
