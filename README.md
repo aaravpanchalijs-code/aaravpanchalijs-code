@@ -87,21 +87,6 @@ me = {
   <img src="https://skillicons.dev/icons?i=c,cpp,go,python,js,ts,react,nodejs,express,fastapi,mongodb,sqlite,postgres,docker,linux,git,github,vscode&perline=9&theme=dark" alt="Technology stack"/>
 </p>
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aaravpanchalijs-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E5383B&icon_color=E5383B&text_color=C9D1D9&border_radius=12" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaravpanchalijs-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5383B&text_color=C9D1D9&border_radius=12" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=aaravpanchalijs-code&hide_border=true&background=0D1117&ring=E5383B&fire=E5383B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5383B&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaravpanchalijs-code&bg_color=0D1117&color=C9D1D9&line=E5383B&point=FFFFFF&area=true&area_color=E5383B&hide_border=true&radius=12" alt="Contribution graph"/>
-</p>
-
 ---
 
 <p align="center">
