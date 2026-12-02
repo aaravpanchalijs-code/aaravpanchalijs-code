@@ -67,7 +67,7 @@ me = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.com/aaravpanchalijs-code/File_Transfer_System">File Transfer System</a></h3>
+      <h3>📡 <a href="https://github.com/aaravpanchalijs-code/File_Transfer_System">File Transfer System - IC Project</a></h3>
       <sub><b>Systems Programming · C</b></sub>
       <p>A client-server file transfer application built on TCP/IP sockets, supporting reliable file transfers across machines.</p>
       <p><code>C</code> <code>TCP/IP</code> <code>Sockets</code> <code>Networking</code></p>
@@ -75,7 +75,7 @@ me = {
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/devlup-labs/devlup-official-website">Devlup Official Website</a></h3>
       <sub><b>Open Source · Web Development</b></sub>
-      <p>A collaborative web project for Devlup Labs at IIT Jodhpur, involving frontend and backend development.</p>
+      <p>A collaborative revamp project for Devlup Labs at IIT Jodhpur, involving frontend and backend development.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Web Development</code></p>
     </td>
   </tr>
