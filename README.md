@@ -48,29 +48,6 @@ me = {
 - **Early 2026** — Built backend applications, explored computer networking and contributed to development projects.
 - **2026** — Started working on systems-oriented projects involving Go, cybersecurity and infrastructure.
 
-## 💼 Experience & Collaboration
-
-<table>
-  <tr>
-    <td width="32%" valign="top">
-      <b>Software Developer</b><br/>
-      <sub>Ghostwire · Devlup Labs</sub>
-    </td>
-    <td valign="top">
-      Working on a Zero Trust remote-access platform, focusing on backend development, device enrollment, coordination APIs and networking.
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <b>Open Source Development</b><br/>
-      <sub>Devlup Labs · IIT Jodhpur</sub>
-    </td>
-    <td valign="top">
-      Exploring collaborative software development and contributing to projects within the open-source community.
-    </td>
-  </tr>
-</table>
-
 ## 🚀 Projects
 
 <table>
