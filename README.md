@@ -53,9 +53,9 @@ me = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/devlup-labs/Ghostwire">Ghostwire</a></h3>
-      <sub><b>Zero Trust Networking · Go</b></sub>
-      <p>A self-hosted Zero Trust remote-access platform focused on secure device enrollment, policy-based access and peer-to-peer connectivity.</p>
+      <h3>🛡️ <a href="https://github.com/devlup-labs/Ghostwire">Ghostwire-SoC'26</a></h3>
+      <sub><b>Zero Trust Networking (ZTNA) · Go</b></sub>
+      <p>A self-hosted Zero Trust remote-access platform implemented on top of WireGuard protocol and focused peer-to-peer connectivity.</p>
       <p><code>Go</code> <code>WireGuard</code> <code>STUN</code> <code>Networking</code></p>
     </td>
     <td width="50%" valign="top">
@@ -73,7 +73,7 @@ me = {
       <p><code>C</code> <code>TCP/IP</code> <code>Sockets</code> <code>Networking</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/devlup-labs/devlup-official-website">Devlup Official Website</a></h3>
+      <h3>🌐 <a href="https://github.com/devlup-labs/devlup-official-website">Devlup Official Website-WoC'25</a></h3>
       <sub><b>Open Source · Web Development</b></sub>
       <p>A collaborative revamp project for Devlup Labs at IIT Jodhpur, involving frontend and backend development.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Web Development</code></p>
