@@ -81,7 +81,7 @@ me = {
   </tr>
 </table>
 
-## 🧰 Tech Stack
+## 🧰 Technologies I've Tinkered with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,go,python,js,ts,react,nodejs,express,fastapi,mongodb,sqlite,postgres,docker,linux,git,github,vscode&perline=9&theme=dark" alt="Technology stack"/>
