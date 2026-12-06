@@ -59,7 +59,7 @@ me = {
       <p><code>Go</code> <code>WireGuard</code> <code>STUN</code> <code>Networking</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/aaravpanchalijs-code/GOPasswordManager">Go Password Manager</a></h3>
+      <h3>🔐 <a href="https://github.com/aaravpanchalijs-code/Secure-Vault">Secure Vault</a></h3>
       <sub><b>Backend · Security · Go</b></sub>
       <p>A password manager built with Go, MongoDB and AES-GCM encryption, featuring authentication and secure password storage.</p>
       <p><code>Go</code> <code>MongoDB</code> <code>JWT</code> <code>AES-GCM</code></p>
