@@ -61,7 +61,7 @@ me = {
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/aaravpanchalijs-code/Secure-Vault">Secure Vault</a></h3>
       <sub><b>Backend · Security · Go</b></sub>
-      <p>A password manager built with Go, MongoDB and AES-GCM encryption, featuring authentication and secure password storage.</p>
+      <p>A password manager built with GoLang, React, TypeScript, and PostgreSQL. It encrypts vault entries in the browser using before           storing them, so the server stores encrypted records without receiving the vault passphrase.</p>
       <p><code>Go</code> <code>MongoDB</code> <code>JWT</code> <code>AES-GCM</code></p>
     </td>
   </tr>
